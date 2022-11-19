@@ -15,17 +15,13 @@
 
 Диаграммы классов к разрабатываемой системе представлены в пунктах 2.1-2.3.
 <b><h3>2.1. ER-диаграмма потоков</h2>
-
-
-
+![image](https://user-images.githubusercontent.com/92054994/202859026-ed58d302-ea09-4d4c-84bb-3c05320b59d4.png)
 
 <b><h3>2.2. ER-диаграмма ролей</h2>
-
-
+![image](https://user-images.githubusercontent.com/92054994/202859577-35723dec-d8ac-4583-aa65-464ef9132893.png)
 
 <b><h3>2.3. ER-диаграмма модулей</h2>
-
-
+![image](https://user-images.githubusercontent.com/92054994/202860159-3c8e169d-f57c-4482-8187-ee41dc8bd2d8.png)
 
 <br>
 <b><h2>3. Диаграмма последовательности (Sequence Diagram)</h2>
